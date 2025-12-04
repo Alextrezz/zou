@@ -1,0 +1,122 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "张三",
+      "email": "zhangsan@example.com",
+      "role": "管理员",
+      "avatar": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 2,
+      "name": "李四",
+      "email": "lisi@example.com",
+      "role": "普通用户",
+      "avatar": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 3,
+      "name": "王五",
+      "email": "wangwu@example.com",
+      "role": "普通用户",
+      "avatar": "https://via.placeholder.com/150"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "产品A",
+      "description": "这是产品A的详细描述",
+      "price": 100,
+      "stock": 50,
+      "image": "https://via.placeholder.com/300"
+    },
+    {
+      "id": 2,
+      "name": "产品B",
+      "description": "这是产品B的详细描述",
+      "price": 200,
+      "stock": 30,
+      "image": "https://via.placeholder.com/300"
+    },
+    {
+      "id": 3,
+      "name": "产品C",
+      "description": "这是产品C的详细描述",
+      "price": 300,
+      "stock": 20,
+      "image": "https://via.placeholder.com/300"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "orderNumber": "ORD-2023-0001",
+      "customerName": "张三",
+      "date": "2023-01-15",
+      "total": 350,
+      "status": "已完成"
+    },
+    {
+      "id": 2,
+      "orderNumber": "ORD-2023-0002",
+      "customerName": "李四",
+      "date": "2023-01-16",
+      "total": 200,
+      "status": "处理中"
+    },
+    {
+      "id": 3,
+      "orderNumber": "ORD-2023-0003",
+      "customerName": "王五",
+      "date": "2023-01-17",
+      "total": 500,
+      "status": "已取消"
+    }
+  ],
+  "dashboardStats": {
+    "totalUsers": 150,
+    "totalProducts": 50,
+    "totalOrders": 320,
+    "totalRevenue": 45000,
+    "monthlyGrowth": 15.5,
+    "activeUsers": 85
+  },
+  "recentActivities": [
+    {
+      "id": 1,
+      "user": "张三",
+      "action": "登录系统",
+      "time": "今天 09:30"
+    },
+    {
+      "id": 2,
+      "user": "李四",
+      "action": "创建订单",
+      "time": "今天 10:15"
+    },
+    {
+      "id": 3,
+      "user": "王五",
+      "action": "更新个人资料",
+      "time": "今天 11:45"
+    }
+  ],
+  "faqs": [
+    {
+      "id": 1,
+      "question": "如何注册新账户？",
+      "answer": "点击页面右上角的注册按钮，填写必要信息并验证邮箱即可完成注册。"
+    },
+    {
+      "id": 2,
+      "question": "忘记密码怎么办？",
+      "answer": "在登录页面点击忘记密码链接，输入您的注册邮箱，我们会发送重置密码的链接到您的邮箱。"
+    },
+    {
+      "id": 3,
+      "question": "如何联系客服？",
+      "answer": "您可以通过页面底部的联系我们表单，或发送邮件至support@example.com与我们联系。"
+    }
+  ]
+}

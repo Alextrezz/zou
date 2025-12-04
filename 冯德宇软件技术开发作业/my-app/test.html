@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>测试页面</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        .test-btn {
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .test-btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>FitCircle测试页面</h1>
+    <p>这是一个简单的测试页面，用于检查基本功能是否正常工作。</p>
+    <button class="test-btn" onclick="testFunction()">测试按钮</button>
+    
+    <script>
+        function testFunction() {
+            alert('测试按钮点击成功！');
+            console.log('测试函数执行成功');
+        }
+        
+        // 页面加载完成后执行
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('页面加载完成');
+            alert('页面加载成功！');
+        });
+    </script>
+</body>
+</html>
